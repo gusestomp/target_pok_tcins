@@ -1,5 +1,5 @@
 {
-    "version": "2026-11-02",
+    "version": "2026-12-03",
     "items": [
         {
             "tcin": "1013166576",
@@ -2004,25 +2004,25 @@
             "release_date": null
         },
         {
-            "tcin": "94411712",
+            "tcin": "1012663800",
             "name": "Cynthia's Garchomp ex Box",
             "set_code": "ASS BOX",
             "set_name": "ASS BOX",
             "item_category": "Box",
             "price": 44.99,
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_14a60bed-1f3e-4143-8f42-ba4ace9db1b5?qlt=85&hei=600&wid=600",
-            "url": "https://www.target.com/p/-/A-94411712",
+            "url": "https://www.target.com/p/-/A-1012663800",
             "release_date": null
         },
         {
-            "tcin": "94411701",
+            "tcin": "1012663801",
             "name": "Bellibolt ex Box",
             "set_code": "ASS BOX",
             "set_name": "ASS BOX",
             "item_category": "Box",
             "price": 39.99,
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_ed390af4-3e6c-4dcd-bc7d-764bdb843f86?qlt=85&hei=600&wid=600",
-            "url": "https://www.target.com/p/-/A-94411701",
+            "url": "https://www.target.com/p/-/A-1012663801",
             "release_date": null
         },
         {
