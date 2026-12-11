@@ -47,13 +47,24 @@
         },
         {
             "tcin": "1010892069",
-            "name": "30th Celebration Tin",
+            "name": "30th Celebration Tin (5 pack)",
             "set_code": "ME5.5",
             "set_name": "30th Celebration",
             "item_category": "Tin",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_d9d7ff82-a91c-4587-9dac-b9aaa88e8b33?wid=600&hei=600&qlt=85",
             "price": "29.99",
             "url": "https://www.target.com/p/-/A-1010892069",
+            "release_date": "2026-09-16"
+        },
+        {
+            "tcin": "1012470483",
+            "name": "30th Celebration Tin (4 pack)",
+            "set_code": "ME5.5",
+            "set_name": "30th Celebration",
+            "item_category": "Tin",
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_9e44b458-631c-44a8-a100-5538d18951be?wid=600&hei=600&qlt=85",
+            "price": "24.99",
+            "url": "https://www.target.com/p/-/A-1012470483",
             "release_date": "2026-09-16"
         },
         {
