@@ -1883,6 +1883,17 @@
             "release_date": null
         },
         {
+            "tcin": "1015806418",
+            "name": "2027 Valentine's Day Box",
+            "set_code": "ASS BOX",
+            "set_name": "ASS BOX",
+            "item_category": "Box",
+            "price": 17.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_63ebeebc-146f-45cd-b981-3d116db4e67d?qlt=85&hei=600&wid=600",
+            "url": "https://www.target.com/p/-/A-1015806418",
+            "release_date": null
+        },
+        {
             "tcin": "95225595",
             "name": "First Partner Illustration Collection - Series 1",
             "set_code": "ASS BOX",
@@ -1936,6 +1947,17 @@
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_ae6cd619-7404-45d5-beaf-239e1e98e69e?qlt=85&hei=600&wid=600",
             "url": "https://www.target.com/p/-/A-1011209273",
             "release_date": "2026-07-03"
+        },
+        {
+            "tcin": "",
+            "name": "2027 Pokemon Day Collection",
+            "set_code": "ASS BOX",
+            "set_name": "ASS BOX",
+            "item_category": "Box",
+            "price": 16.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_b3b96591-f5b3-49cb-8679-b610864ed78b?qlt=85&hei=600&wid=600",
+            "url": "https://www.target.com/p/-/A-1016091992",
+            "release_date": null
         },
         {
             "tcin": "95082138",
