@@ -1,6 +1,50 @@
 {
-    "version": "2026-12-10",
+    "version": "2026-12-18",
     "items": [
+				{
+				  "tcin": "1016010420",
+				  "name": "Flowing Fists Booster Box",
+				  "set_code": "ME07",
+				  "set_name": "Flowing Fists",
+				  "item_category": "Booster Box",
+				  "image_url": "https://target.scene7.com/is/image/Target/GUEST_481f9160-e188-4658-b1e1-1f9120618457?wid=600&hei=600&qlt=85",
+				  "price": 179.99,
+				  "url": "https://www.target.com/p/-/A-1016010420",
+				  "release_date": "2027-02-07"
+				},
+				{
+				  "tcin": "1015806436",
+				  "name": "Flowing Fists ETB",
+				  "set_code": "ME07",
+				  "set_name": "Flowing Fists",
+				  "item_category": "ETB",
+				  "image_url": "https://target.scene7.com/is/image/Target/GUEST_9b2fa7d8-b2c3-4bbe-8756-f1e2b4cf3066?wid=600&hei=600&qlt=85",
+				  "price": 59.99,
+				  "url": "https://www.target.com/p/-/A-1015806436",
+				  "release_date": "2027-02-07"
+				},
+				{
+				  "tcin": "1015806435",
+				  "name": "Flowing Fists Booster Bundle",
+				  "set_code": "ME07",
+				  "set_name": "Flowing Fists",
+				  "item_category": "Booster Bundle",
+				  "image_url": "https://target.scene7.com/is/image/Target/GUEST_4083c4e2-2656-4a6f-8a48-72bf8442f144?wid=600&hei=600&qlt=85",
+				  "price": 29.99,
+				  "url": "https://www.target.com/p/-/A-1015806435",
+				  "release_date": "2027-02-07"
+				},
+				{
+				  "tcin": "1015806428",
+				  "name": "Flowing Fists 3pk Blister",
+				  "set_code": "ME07",
+				  "set_name": "Flowing Fists",
+				  "item_category": "3pk",
+				  "image_url": "https://target.scene7.com/is/image/Target/GUEST_921234b6-7926-4ba3-bc44-63f0bb19cf44?wid=600&hei=600&qlt=85",
+				  "price": 14.99,
+				  "url": "https://www.target.com/p/-/A-1015806428",
+				  "release_date": "2027-02-07"
+				},
         {
             "tcin": "1013166576",
             "name": "Delta Reign Booster Box",
@@ -8,7 +52,7 @@
             "set_name": "Delta Reign",
             "item_category": "Booster Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_5c37cdaf-4aba-4d9f-a0a2-a7cdb408c37a?wid=600&hei=600&qlt=85",
-            "price": "179.99",
+            "price": 179.99,
             "url": "https://www.target.com/p/-/A-1013166576",
             "release_date": "2026-11-06"
         },
@@ -19,7 +63,7 @@
             "set_name": "Delta Reign",
             "item_category": "ETB",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_caf85bbf-d82a-4818-ae0e-166fde1ba2c4?wid=600&hei=600&qlt=85",
-            "price": "59.99",
+            "price": 59.99,
             "url": "https://www.target.com/p/-/A-1012793604",
             "release_date": "2026-11-06"
         },
@@ -30,7 +74,7 @@
             "set_name": "Delta Reign",
             "item_category": "Booster Bundle",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_60c0c82c-ced8-44a4-bbda-848bd235f102?wid=600&hei=600&qlt=85",
-            "price": "29.99",
+            "price": 29.99,
             "url": "https://www.target.com/p/-/A-1013166578",
             "release_date": "2026-11-06"
         },
@@ -41,7 +85,7 @@
             "set_name": "Delta Reign",
             "item_category": "3pk",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_48a61987-fdbd-4c46-aa65-5ee3c007471b?wid=600&hei=600&qlt=85",
-            "price": "14.99",
+            "price": 14.99,
             "url": "https://www.target.com/p/-/A-1013166573",
             "release_date": "2026-11-06"
         },
@@ -52,7 +96,7 @@
             "set_name": "30th Celebration",
             "item_category": "Tin",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_d9d7ff82-a91c-4587-9dac-b9aaa88e8b33?wid=600&hei=600&qlt=85",
-            "price": "29.99",
+            "price": 29.99,
             "url": "https://www.target.com/p/-/A-1010892069",
             "release_date": "2026-09-16"
         },
@@ -63,7 +107,7 @@
             "set_name": "30th Celebration",
             "item_category": "Tin",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_9e44b458-631c-44a8-a100-5538d18951be?wid=600&hei=600&qlt=85",
-            "price": "24.99",
+            "price": 24.99,
             "url": "https://www.target.com/p/-/A-1012470483",
             "release_date": "2026-09-16"
         },
@@ -74,7 +118,7 @@
             "set_name": "30th Celebration",
             "item_category": "Poster",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_caff1c6e-b09a-498d-99d5-d5b66202fa70?wid=600&hei=600&qlt=85&fmt=pjpeg",
-            "price": "19.99",
+            "price": 19.99,
             "url": "https://www.target.com/p/-/A-1010892067",
             "release_date": "2026-09-16"
         },
@@ -85,7 +129,7 @@
             "set_name": "30th Celebration",
             "item_category": "Binder",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_e3f41174-8c2d-420c-b59a-2a40857a89b0?wid=600&hei=600&qlt=85",
-            "price": "39.99",
+            "price": 39.99,
             "url": "https://www.target.com/p/-/A-1010892074",
             "release_date": "2026-12-04"
         },
@@ -96,7 +140,7 @@
             "set_name": "30th Celebration",
             "item_category": "Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_f9e7c2d5-6716-4b74-8e38-d3d52fda19ab?wid=600&hei=600&qlt=85",
-            "price": "11.99",
+            "price": 11.99,
             "url": "https://www.target.com/p/-/A-1010892070",
             "release_date": "2026-09-16"
         },
@@ -107,7 +151,7 @@
             "set_name": "30th Celebration",
             "item_category": "Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_5f91a99f-2a33-4c89-8dbf-db1243d413a2?wid=600&hei=600&qlt=85",
-            "price": "29.99",
+            "price": 29.99,
             "url": "https://www.target.com/p/-/A-1010892065",
             "release_date": "2026-09-16"
         },
@@ -118,7 +162,7 @@
             "set_name": "30th Celebration",
             "item_category": "Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_65085291-1d03-4b66-8c88-729c7ac7b66b?wid=600&hei=600&qlt=85",
-            "price": "29.99",
+            "price": 29.99,
             "url": "https://www.target.com/p/-/A-1010892068",
             "release_date": "2026-09-16"
         },
@@ -129,7 +173,7 @@
             "set_name": "30th Celebration",
             "item_category": "Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_82170e49-e108-4cf7-bd78-dc227820e66f?wid=600&hei=600&qlt=85",
-            "price": "49.99",
+            "price": 49.99,
             "url": "https://www.target.com/p/-/A-1012663804",
             "release_date": "2026-11-06"
         },
@@ -140,7 +184,7 @@
             "set_name": "30th Celebration",
             "item_category": "Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_b5cadd3b-c77c-43aa-9c05-e9a89dbf7867?wid=600&hei=600&qlt=85",
-            "price": "39.99",
+            "price": 39.99,
             "url": "https://www.target.com/p/-/A-1012850573",
             "release_date": "2026-11-06"
         },
@@ -151,7 +195,7 @@
             "set_name": "30th Celebration",
             "item_category": "Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_717c962d-4046-4c1a-a60c-2c9817f07845?wid=600&hei=600&qlt=85",
-            "price": "39.99",
+            "price": 39.99,
             "url": "https://www.target.com/p/-/A-1012793603",
             "release_date": "2026-11-06"
         },
@@ -162,7 +206,7 @@
             "set_name": "30th Celebration",
             "item_category": "UPC",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_1d1a3925-2c35-44db-b792-7d94a550cb9f?wid=600&hei=600&qlt=85",
-            "price": "249.99",
+            "price": 249.99,
             "url": "https://www.target.com/p/-/A-1012850570",
             "release_date": "2026-11-06"
         },
@@ -173,7 +217,7 @@
             "set_name": "30th Celebration",
             "item_category": "UPC",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_d4fcd0bd-c6b3-4145-983d-c5b89dc5b17c?wid=600&hei=600&qlt=85",
-            "price": "249.99",
+            "price": 249.99,
             "url": "https://www.target.com/p/-/A-1012850572",
             "release_date": "2026-11-06"
         },
@@ -184,7 +228,7 @@
             "set_name": "30th Celebration",
             "item_category": "ETB",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_40ed4d44-2adc-4cfe-a27b-0ce8b6e73cba?wid=600&hei=600&qlt=85",
-            "price": "69.99",
+            "price": 69.99,
             "url": "https://www.target.com/p/-/A-1010892076",
             "release_date": "2026-09-16"
         },
@@ -195,7 +239,7 @@
             "set_name": "30th Celebration",
             "item_category": "Booster Bundle",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_dced4296-9e16-4dfc-ba82-1cf211e03dbc?wid=600&hei=600&qlt=85",
-            "price": "31.99",
+            "price": 31.99,
             "url": "https://www.target.com/p/-/A-1011407490",
             "release_date": "2026-09-16"
         },
@@ -206,7 +250,7 @@
             "set_name": "30th Celebration",
             "item_category": "3pk",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_2dd4c0e4-c391-4284-b6d0-384f8999fd6a?wid=600&hei=600&qlt=85",
-            "price": "18.99",
+            "price": 18.99,
             "url": "https://www.target.com/p/-/A-1010892078",
             "release_date": "2026-09-16"
         },
@@ -217,7 +261,7 @@
             "set_name": "30th Celebration",
             "item_category": "Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_d468293a-fb30-4b49-ba4e-4af57b55a85a?wid=600&hei=600&qlt=85",
-            "price": "12.99",
+            "price": 12.99,
             "url": "https://www.target.com/p/-/A-1012422107",
             "release_date": "2026-09-16"
         },
@@ -228,7 +272,7 @@
             "set_name": "30th Celebration",
             "item_category": "Deck",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_79541c1b-7e30-4a74-92e9-d5f82a6526f9?wid=600&hei=600&qlt=85",
-            "price": "24.99",
+            "price": 24.99,
             "url": "https://www.target.com/p/-/A-1010892075",
             "release_date": "2026-09-16"
         },
@@ -239,7 +283,7 @@
             "set_name": "30th Celebration",
             "item_category": "Deck",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_22f21ea8-6883-47a7-b04f-65f6a42d9148?wid=600&hei=600&qlt=85",
-            "price": "24.99",
+            "price": 24.99,
             "url": "https://www.target.com/p/-/A-1010892071",
             "release_date": "2026-09-16"
         },
@@ -250,7 +294,7 @@
             "set_name": "Pitch Black",
             "item_category": "Booster Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_277c0cd5-9414-4ec6-a94e-72a551d3dcdc?qlt=85&hei=600&wid=600",
-            "price": "179.99",
+            "price": 179.99,
             "url": "https://www.target.com/p/-/A-1011483413",
             "release_date": "2026-07-17"
         },
@@ -261,7 +305,7 @@
             "set_name": "Pitch Black",
             "item_category": "ETB",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_a21f87e0-c6a8-48f4-bb66-2e4c626562d6?qlt=85&hei=600&wid=600",
-            "price": "59.99",
+            "price": 59.99,
             "url": "https://www.target.com/p/-/A-1011483406",
             "release_date": "2026-07-17"
         },
@@ -272,7 +316,7 @@
             "set_name": "Pitch Black",
             "item_category": "Booster Bundle",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_ad499d78-6ba6-4abc-a993-30cc3f5776d3?qlt=85&hei=600&wid=600",
-            "price": "29.99",
+            "price": 29.99,
             "url": "https://www.target.com/p/-/A-1011483414",
             "release_date": "2026-07-17"
         },
@@ -283,7 +327,7 @@
             "set_name": "Pitch Black",
             "item_category": "3pk",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_2016d0f7-7ea8-44cb-81ae-174d31d3c15c?qlt=85&hei=600&wid=600",
-            "price": "14.99",
+            "price": 14.99,
             "url": "https://www.target.com/p/-/A-1011483408",
             "release_date": "2026-07-17"
         },
@@ -294,7 +338,7 @@
             "set_name": "Chaos Rising",
             "item_category": "Booster Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_8b2bc269-be51-4c53-9455-af48e36e1367?qlt=85&hei=600&wid=600",
-            "price": "179.99",
+            "price": 179.99,
             "url": "https://www.target.com/p/-/A-1010679865",
             "release_date": "2026-05-22"
         },
@@ -305,7 +349,7 @@
             "set_name": "Chaos Rising",
             "item_category": "ETB",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_9a0e801e-fad5-4f22-905d-5c167f03ac41?qlt=85&hei=600&wid=600",
-            "price": "59.99",
+            "price": 59.99,
             "url": "https://www.target.com/p/-/A-95267143",
             "release_date": "2026-05-22"
         },
@@ -316,7 +360,7 @@
             "set_name": "Chaos Rising",
             "item_category": "Booster Bundle",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_de896676-8332-46bd-b36f-d863b43df7ad?qlt=85&hei=600&wid=600",
-            "price": "29.99",
+            "price": 29.99,
             "url": "https://www.target.com/p/-/A-95298172",
             "release_date": "2026-05-22"
         },
@@ -327,7 +371,7 @@
             "set_name": "Chaos Rising",
             "item_category": "3pk",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_b918d159-3a95-44aa-a52f-792c0555cd65?qlt=85&hei=600&wid=600",
-            "price": "14.99",
+            "price": 14.99,
             "url": "https://www.target.com/p/-/A-95298174",
             "release_date": "2026-05-22"
         },
@@ -338,7 +382,7 @@
             "set_name": "Perfect Order",
             "item_category": "Booster Box",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_58b30dcb-947c-4e12-ab8e-3075b46c065e?qlt=85&hei=600&wid=600",
-            "price": "179.99",
+            "price": 179.99,
             "url": "https://www.target.com/p/-/A-95252674",
             "release_date": "2026-03-27"
         },
@@ -349,7 +393,7 @@
             "set_name": "Perfect Order",
             "item_category": "ETB",
             "image_url": "resources/images/product_images/me03-etb.jpeg",
-            "price": "59.99",
+            "price": 59.99,
             "url": "https://www.target.com/p/-/A-95230445",
             "release_date": "2026-03-27"
         },
@@ -360,7 +404,7 @@
             "set_name": "Perfect Order",
             "item_category": "Booster Bundle",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_add75f83-a4e4-44ed-b284-77b0dfb93cee?qlt=85&hei=600&wid=600",
-            "price": "29.99",
+            "price": 29.99,
             "url": "https://www.target.com/p/-/A-95230447",
             "release_date": "2026-03-27"
         },
@@ -371,7 +415,7 @@
             "set_name": "Perfect Order",
             "item_category": "3pk",
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_709d00c5-cb92-4ec6-a04d-14990c148131?qlt=85&hei=600&wid=600",
-            "price": "15.99",
+            "price": 15.99,
             "url": "https://www.target.com/p/-/A-95230446",
             "release_date": "2026-03-27"
         },
@@ -2390,6 +2434,10 @@
         }
     ],
     "category_names": {
+    		"ME07": {
+      		"display_name": "ME07 - Flowing Fists",
+        	"image": "https://mcdn.pokemon.com/image/upload/c_limit,w_1439/f_auto/q_auto:best/v1/live/pcom-cms/static-assets/cms3/us/img/trading-card-game/tiles/me/me07/announce/me07-169-en.png"
+      	},
         "ME06": {
             "display_name": "ME06 - Delta Reign",
             "image": "https://rarecards.nl/cdn/shop/articles/delta_reign_logo_21126973-e9e1-4dc0-8f8a-03879cc89e80.jpg"
