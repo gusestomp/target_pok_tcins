@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-18",
+    "version": "2026-12-21",
     "items": [
 				{
 				  "tcin": "1016010420",
@@ -2453,6 +2453,237 @@
             "image_url": "https://target.scene7.com/is/image/Target/GUEST_7d4df2e4-e4e0-4688-9231-9a6cecdef42f?wid=600&hei=600&qlt=85",
             "url": "https://www.target.com/p/-/A-91670548",
             "release_date": null
+        },
+        {
+            "tcin": "1012363466",
+            "name": "One Piece Card Game: Starter Deck - Baroque Works ST-38",
+            "set_code": "OP",
+            "set_name": "One Piece",
+            "item_category": "Deck",
+            "price": 17.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_7a75d3bc-ed7b-48f8-a525-9aeafc26ef7b?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1012363466",
+            "release_date": "2026-12-18"
+        },
+        {
+            "tcin": "1012363464",
+            "name": "One Piece Card Game: Starter Deck - The Desert Princess And The Pirates ST-37",
+            "set_code": "OP",
+            "set_name": "One Piece",
+            "item_category": "Deck",
+            "price": 17.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_b318391d-b3f9-4910-b6f6-b1e6ff03dd51?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1012363464",
+            "release_date": "2026-12-18"
+        },
+        {
+            "tcin": "1012438501",
+            "name": "One Piece Card Game - Shanks/Benn.Beckman - Illustration Box IB-10",
+            "set_code": "OP",
+            "set_name": "One Piece",
+            "item_category": "Box",
+            "price": 23.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_70327ef7-79ad-4f99-bccc-6b1790a0cd4a?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1012438501",
+            "release_date": "2026-12-04"
+        },
+        {
+            "tcin": "1012438500",
+            "name": "One Piece Card Game: Vinsmoke Sanji/Charlotte Pudding - Illustration Box IB-09",
+            "set_code": "OP",
+            "set_name": "One Piece",
+            "item_category": "Box",
+            "price": 23.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_70885daf-ea13-4b1b-9b97-2e312ca6e916?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1012438500",
+            "release_date": "2026-12-04"
+        },
+        {
+            "tcin": "1012363468",
+            "name": "One Piece Trading Card Game: One Piece Heroines - Gift Collection",
+            "set_code": "OP",
+            "set_name": "One Piece",
+            "item_category": "Box",
+            "price": 45.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_3d468914-a575-467e-b0e8-6b73dfd774d5?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1012363468",
+            "release_date": "2026-11-20"
+        },
+        {
+            "tcin": "1013250869",
+            "name": "World's Greatest Card Chase One Piece Trading Card Blaster Box",
+            "set_code": "OP",
+            "set_name": "One Piece",
+            "item_category": "Box",
+            "price": 25.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_5d3a12c6-d4e4-4ffd-9bc5-a26ec4b9b7e2?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1013250869",
+            "release_date": null
+        },
+        {
+            "tcin": "1011426606",
+            "name": "LAVA Lamp + NeeDoh GWP Blue Lava",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Lamp",
+            "price": 30.00,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_5f155807-70d3-467b-88bf-3bb9adefa46c?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1011426606",
+            "release_date": null
+        },
+        {
+            "tcin": "94998268",
+            "name": "Nee Doh Cloud Pleaser Fidget Toys",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_129f4309-c1a4-4344-afbd-5da5e4f60474?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-94998268",
+            "release_date": null
+        },
+        {
+            "tcin": "1010168949",
+            "name": "NeeDoh Advent Calendar Fidget Toy",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Advent Calendar",
+            "price": 24.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_35c8fefc-618b-4b18-9017-6a0f82ac2631?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1010168949",
+            "release_date": null
+        },
+        {
+            "tcin": "94856726",
+            "name": "NeeDoh Color Change (Colors May Vary)",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_9fe82a56-6d50-4bbb-a1d2-081ef6d9bf55?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-94856726",
+            "release_date": null
+        },
+        {
+            "tcin": "94856728",
+            "name": "NeeDoh Cool Cats (Colors May Vary)",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_56395569-b85d-47c3-ae68-204dab47e560?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-94856728",
+            "release_date": null
+        },
+        {
+            "tcin": "94619823",
+            "name": "NeeDoh Fuzz Ball (Colors May Vary)",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_d152a661-c0c8-40d1-b959-d4c02159b7b3?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-94619823",
+            "release_date": null
+        },
+        {
+            "tcin": "95271190",
+            "name": "NeeDoh Ginger Glowman Fidget Toy",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_50b6992d-12f6-4d4f-a667-a6e55fdae7ff?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-95271190",
+            "release_date": null
+        },
+        {
+            "tcin": "1012454167",
+            "name": "NeeDoh GumDrop Fidget Toy",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_0894f462-3b20-4481-995f-788db952a2f6?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1012454167",
+            "release_date": null
+        },
+        {
+            "tcin": "95288403",
+            "name": "NeeDoh Gummy Bear Fidget Toy",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_5714d7f6-dab8-49f6-b554-deb0349d9ac8?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-95288403",
+            "release_date": null
+        },
+        {
+            "tcin": "94856724",
+            "name": "NeeDoh Mello Mallo (Colors May Vary)",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_9e174210-e232-44cf-b838-4dfc7465922e?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-94856724",
+            "release_date": null
+        },
+        {
+            "tcin": "94856727",
+            "name": "NeeDoh Nice Cream Cone (Colors May Vary)",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_90705cb9-f49f-4053-8956-3e32c9455319?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-94856727",
+            "release_date": null
+        },
+        {
+            "tcin": "94619824",
+            "name": "NeeDoh Nice Cube Glitter and Glow (Colors May Vary)",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_1afd05d9-da32-462e-bbbd-0aa2befbb9ca?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-94619824",
+            "release_date": null
+        },
+        {
+            "tcin": "1012454169",
+            "name": "NeeDoh Nice Cube Glow Fidget Toy",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_a0b37b54-395a-4bd3-b29e-39dfd395f635?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-1012454169",
+            "release_date": null
+        },
+        {
+            "tcin": "95256948",
+            "name": "NeeDoh Nice Cube Wow Flake",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_64f3a773-2414-4452-b4ec-254a4e6467c9?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-95256948",
+            "release_date": null
+        },
+        {
+            "tcin": "94856729",
+            "name": "NeeDoh Teenie Funky Pups - 3pk (Colors May Vary)",
+            "set_code": "NEEDOH",
+            "set_name": "NeeDoh",
+            "item_category": "Fidget Toy",
+            "price": 5.99,
+            "image_url": "https://target.scene7.com/is/image/Target/GUEST_e6d2abaa-1065-4f29-a4a1-34ca0ad62956?wid=600&hei=600&qlt=85",
+            "url": "https://www.target.com/p/-/A-94856729",
+            "release_date": null
         }
     ],
     "category_names": {
@@ -2563,6 +2794,14 @@
         "ASS TIN": {
             "display_name": "ASSORTED TINS",
             "image": ""
+        },
+        "OP": {
+            "display_name": "ONE PIECE",
+            "image": "https://target.scene7.com/is/image/Target/GUEST_7a75d3bc-ed7b-48f8-a525-9aeafc26ef7b?wid=600&hei=600&qlt=85"
+        },
+        "NEEDOH": {
+            "display_name": "NEEDOH",
+            "image": "https://target.scene7.com/is/image/Target/GUEST_9e174210-e232-44cf-b838-4dfc7465922e?wid=600&hei=600&qlt=85"
         }
     },
     "product_type_display_priority": {
@@ -2576,6 +2815,9 @@
         "2pk": 8,
         "UPC": 9,
         "Tin": 10,
-        "Deck": 11
+        "Deck": 11,
+        "Fidget Toy": 12,
+        "Advent Calendar": 13,
+        "Lamp": 14
     }
 }
